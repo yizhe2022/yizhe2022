@@ -16,6 +16,14 @@ A powerful **investment journal tool** for modern investors.
 
 ---
 
+## 📂 Open Source & Resources
+I maintain a few curated resource lists to help others in the community:
+
+* ⭐ **[Awesome Book Summaries](https://github.com/yizhe2022/awesome-book-summaries)**: A curated list of high-quality book summaries for professionals (Powered by [nookix.com](https://nookix.com)).
+* 📈 **[Investment Journaling Templates](https://github.com/yizhe2022/awesome-investment-journaling-templates)**: Frameworks and checklists for smarter trading and investing (Powered by [stockxy.com](https://stockxy.com)).
+
+---
+
 ## 🛠️ My Tech Stack & Interests
 - **Building with:** TypeScript, React, and modern web technologies.
 - **Obsessed with:** High-quality rich text editors (Notion-style), data-driven decision making, and SEO.
