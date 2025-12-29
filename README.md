@@ -25,6 +25,6 @@ A powerful **investment journal tool** for modern investors.
 
 ## 📫 Connect with me
 - **Website:** [nookix.com](https://nookix.com) / [stockxy.com](https://stockxy.com)
-- **Twitter:** (填入你的Twitter链接)
+- **E-mail:** william@stockxy.com
 
 "The best way to predict the future is to create it."
