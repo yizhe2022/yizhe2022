@@ -32,7 +32,7 @@ I maintain a few curated resource lists to help others in the community:
 ---
 
 ## 📫 Connect with me
-- **Website:** [nookix.com](https://nookix.net) / [stockxy.com](https://stockxy.com)
+- **Website:** [nookix.net](https://nookix.net) / [stockxy.com](https://stockxy.com)
 - **E-mail:** nookixpod@gmail.com
 
 "The best way to predict the future is to create it."
