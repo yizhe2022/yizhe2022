@@ -4,7 +4,7 @@ I'm a developer, indie hacker, and lifelong learner. I'm passionate about buildi
 
 ## 🚀 My Current Projects
 
-### 🎧 [nookix.com](https://nookix.net)
+### 🎧 [nookix.net](https://nookix.net)
 A platform providing **15-minute audio and text book summaries** designed for busy professionals aged 20-40. 
 - **Focus:** Productivity, Business, Psychology, and Self-improvement.
 - **Goal:** Helping you master a book in the time it takes to drink a coffee.
