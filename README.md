@@ -1,4 +1,4 @@
-# Hi there, I'm Maifii 👋
+# Hi there, I'm Keith Z 👋
 
 I'm a developer, indie hacker, and lifelong learner. I'm passionate about building products that help people grow their knowledge and their wealth.
 
