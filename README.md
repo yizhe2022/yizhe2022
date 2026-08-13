@@ -4,7 +4,7 @@ I'm a developer, indie hacker, and lifelong learner. I'm passionate about buildi
 
 ## 🚀 My Current Projects
 
-### 🎧 [nookix.com](https://nookix.com)
+### 🎧 [nookix.com](https://nookix.net)
 A platform providing **15-minute audio and text book summaries** designed for busy professionals aged 20-40. 
 - **Focus:** Productivity, Business, Psychology, and Self-improvement.
 - **Goal:** Helping you master a book in the time it takes to drink a coffee.
@@ -19,7 +19,7 @@ A powerful **investment journal tool** for modern investors.
 ## 📂 Open Source & Resources
 I maintain a few curated resource lists to help others in the community:
 
-* ⭐ **[Awesome Book Summaries](https://github.com/yizhe2022/awesome-book-summaries)**: A curated list of high-quality book summaries for professionals (Powered by [nookix.com](https://nookix.com)).
+* ⭐ **[Awesome Book Summaries](https://github.com/yizhe2022/awesome-book-summaries)**: A curated list of high-quality book summaries for professionals (Powered by [nookix.com](https://nookix.net)).
 * 📈 **[Investment Journaling Templates](https://github.com/yizhe2022/awesome-investment-journaling-templates)**: Frameworks and checklists for smarter trading and investing (Powered by [stockxy.com](https://stockxy.com)).
 
 ---
@@ -32,7 +32,7 @@ I maintain a few curated resource lists to help others in the community:
 ---
 
 ## 📫 Connect with me
-- **Website:** [nookix.com](https://nookix.com) / [stockxy.com](https://stockxy.com)
-- **E-mail:** william@stockxy.com
+- **Website:** [nookix.com](https://nookix.net) / [stockxy.com](https://stockxy.com)
+- **E-mail:** nookixpod@gmail.com
 
 "The best way to predict the future is to create it."
